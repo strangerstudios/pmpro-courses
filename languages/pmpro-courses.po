@@ -2,40 +2,40 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Courses for Membership Add On 2.2.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T18:39:11+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:04:10+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Courses for Membership Add On 2.2.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-courses\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-courses.php
+#: pmpro-courses.php:3
 msgid "Paid Memberships Pro - Courses for Membership Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-courses.php
+#: pmpro-courses.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/pmpro-courses-lms-integration/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-courses.php
+#: pmpro-courses.php:5
 msgid "Create courses and lessons for members. Integrates LMS plugins with Paid Memberships Pro."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-courses.php
+#: pmpro-courses.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-courses.php
+#: pmpro-courses.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -52,9 +52,9 @@ msgid "Click here to add your first course."
 msgstr ""
 
 #: includes/admin.php:49
-#: includes/settings.php:20
 #: includes/admin.php:71
 #: includes/admin.php:76
+#: includes/settings.php:20
 #: includes/settings.php:24
 msgid "Settings"
 msgstr ""
@@ -109,27 +109,27 @@ msgid "Read the Default Course and Lesson documentation &raquo;"
 msgstr ""
 
 #: includes/common.php:136
-#: includes/post-types/courses.php:11
-#: includes/settings.php:12
-#: includes/post-types/courses.php:10
-#: includes/adminpages/class-pmpro-courses-member-edit.php:11
 #: includes/common.php:169
-#: includes/post-types/courses.php:15
 #: includes/common.php:182
 #: includes/common.php:184
+#: includes/post-types/courses.php:11
+#: includes/post-types/courses.php:10
+#: includes/post-types/courses.php:15
+#: includes/settings.php:12
+#: includes/adminpages/class-pmpro-courses-member-edit.php:11
 msgid "Courses"
 msgstr ""
 
 #. translators: %s is the number of lessons.
 #. translators: %s: number of lessons in the course.
 #: includes/common.php:149
+#: includes/common.php:213
+#: includes/common.php:226
+#: includes/common.php:228
 #: includes/courses.php:124
 #: includes/courses.php:131
 #: includes/courses.php:149
-#: includes/common.php:213
 #: includes/courses.php:209
-#: includes/common.php:226
-#: includes/common.php:228
 #: includes/courses.php:218
 #, php-format
 msgid "%s Lesson"
@@ -139,8 +139,8 @@ msgstr[1] ""
 
 #: includes/common.php:217
 #: includes/post-types/courses.php:86
-#: includes/post-types/lessons.php:12
 #: includes/post-types/courses.php:85
+#: includes/post-types/lessons.php:12
 #: includes/post-types/lessons.php:16
 msgid "Lessons"
 msgstr ""
@@ -164,23 +164,25 @@ msgstr ""
 #. translators: %s: link to the course for this lesson.
 #: includes/lessons.php:23
 #: includes/lessons.php:64
+#: includes/lessons.php:67
 #, php-format
 msgid "Course: %s"
 msgstr ""
 
 #: includes/lessons.php:38
+#: includes/lessons.php:79
+#: includes/lessons.php:82
 #: includes/post-types/courses.php:12
 #: includes/post-types/courses.php:43
-#: includes/post-types/lessons.php:71
-#: includes/post-types/lessons.php:80
 #: includes/post-types/courses.php:11
 #: includes/post-types/courses.php:42
-#: includes/adminpages/class-pmpro-courses-member-edit.php:26
-#: includes/lessons.php:79
 #: includes/post-types/courses.php:16
 #: includes/post-types/courses.php:47
+#: includes/post-types/lessons.php:71
+#: includes/post-types/lessons.php:80
 #: includes/post-types/lessons.php:88
 #: includes/post-types/lessons.php:96
+#: includes/adminpages/class-pmpro-courses-member-edit.php:26
 msgid "Course"
 msgstr ""
 
@@ -209,18 +211,18 @@ msgid "Read the LearnDash Integration documentation &raquo;"
 msgstr ""
 
 #: includes/modules/learndash.php:51
-#: includes/modules/lifterlms.php:49
-#: includes/post-types/courses.php:84
-#: includes/modules/senseilms.php:55
-#: includes/modules/tutorlms.php:55
-#: includes/post-types/courses.php:83
 #: includes/modules/learndash.php:56
-#: includes/modules/lifterlms.php:54
-#: includes/modules/senseilms.php:60
-#: includes/modules/tutorlms.php:60
-#: includes/post-types/courses.php:88
 #: includes/modules/learndash.php:57
+#: includes/modules/lifterlms.php:49
+#: includes/modules/lifterlms.php:54
+#: includes/post-types/courses.php:84
+#: includes/post-types/courses.php:83
+#: includes/post-types/courses.php:88
+#: includes/modules/senseilms.php:55
+#: includes/modules/senseilms.php:60
 #: includes/modules/senseilms.php:62
+#: includes/modules/tutorlms.php:55
+#: includes/modules/tutorlms.php:60
 #: includes/modules/tutorlms.php:71
 msgid "Require Membership"
 msgstr ""
@@ -267,12 +269,13 @@ msgid "Course Attributes"
 msgstr ""
 
 #: includes/post-types/courses.php:15
+#: includes/post-types/courses.php:14
+#: includes/post-types/courses.php:19
 #: blocks/build/all-courses/index.js:1
 #: blocks/src/all-courses/edit.js:25
-#: includes/post-types/courses.php:14
-#: includes/lessons.php:170
-#: includes/post-types/courses.php:19
 #: blocks/src/all-courses/edit.js:28
+#: includes/lessons.php:170
+#: includes/lessons.php:173
 msgid "All Courses"
 msgstr ""
 
@@ -333,9 +336,9 @@ msgid "Course not found in Trash"
 msgstr ""
 
 #: includes/post-types/courses.php:26
-#: includes/post-types/lessons.php:27
 #: includes/post-types/courses.php:25
 #: includes/post-types/courses.php:30
+#: includes/post-types/lessons.php:27
 #: includes/post-types/lessons.php:31
 msgid "Featured Image"
 msgstr ""
@@ -347,9 +350,9 @@ msgid "Set course featured image"
 msgstr ""
 
 #: includes/post-types/courses.php:28
-#: includes/post-types/lessons.php:29
 #: includes/post-types/courses.php:27
 #: includes/post-types/courses.php:32
+#: includes/post-types/lessons.php:29
 #: includes/post-types/lessons.php:33
 msgid "Remove featured image"
 msgstr ""
@@ -421,9 +424,9 @@ msgid "Add Lessons"
 msgstr ""
 
 #: includes/post-types/courses.php:120
+#: includes/post-types/courses.php:119
 #: includes/post-types/lessons.php:13
 #: includes/post-types/lessons.php:44
-#: includes/post-types/courses.php:119
 #: includes/post-types/lessons.php:17
 #: includes/post-types/lessons.php:48
 msgid "Lesson"
@@ -436,9 +439,9 @@ msgstr ""
 
 #: includes/post-types/courses.php:161
 #: includes/post-types/courses.php:160
+#: includes/post-types/courses.php:182
 #: includes/courses.php:113
 #: includes/courses.php:170
-#: includes/post-types/courses.php:182
 #: includes/courses.php:120
 #: includes/courses.php:179
 msgid "Edit"
@@ -483,9 +486,9 @@ msgstr ""
 
 #: includes/post-types/lessons.php:17
 #: includes/post-types/lessons.php:18
-#: includes/settings.php:16
 #: includes/post-types/lessons.php:21
 #: includes/post-types/lessons.php:22
+#: includes/settings.php:16
 #: includes/settings.php:20
 msgid "Add New Lesson"
 msgstr ""
@@ -704,8 +707,8 @@ msgstr ""
 #: blocks/build/all-courses/index.js:1
 #: blocks/build/my-courses/index.js:1
 #: blocks/src/all-courses/edit.js:16
-#: blocks/src/my-courses/edit.js:16
 #: blocks/src/all-courses/edit.js:19
+#: blocks/src/my-courses/edit.js:16
 #: blocks/src/my-courses/edit.js:19
 msgid "Limit"
 msgstr ""
@@ -713,8 +716,8 @@ msgstr ""
 #: blocks/build/all-courses/index.js:1
 #: blocks/build/my-courses/index.js:1
 #: blocks/src/all-courses/edit.js:19
-#: blocks/src/my-courses/edit.js:19
 #: blocks/src/all-courses/edit.js:22
+#: blocks/src/my-courses/edit.js:19
 #: blocks/src/my-courses/edit.js:22
 msgid "How many courses should be displayed. Set the value to -1 to show all courses."
 msgstr ""
@@ -722,8 +725,8 @@ msgstr ""
 #: blocks/build/all-courses/index.js:1
 #: blocks/build/my-courses/index.js:1
 #: blocks/src/all-courses/edit.js:24
-#: blocks/src/my-courses/edit.js:24
 #: blocks/src/all-courses/edit.js:27
+#: blocks/src/my-courses/edit.js:24
 #: blocks/src/my-courses/edit.js:27
 msgid "Paid Memberships Pro Courses"
 msgstr ""
@@ -903,10 +906,10 @@ msgid "Progress for course %s"
 msgstr ""
 
 #: includes/common.php:300
-#: includes/post-types/courses.php:90
 #: includes/common.php:301
 #: includes/common.php:314
 #: includes/common.php:316
+#: includes/post-types/courses.php:90
 msgid "Course Outline"
 msgstr ""
 
@@ -957,17 +960,17 @@ msgstr ""
 
 #: includes/courses.php:118
 #: includes/courses.php:174
-#: includes/post-types/courses.php:187
 #: includes/courses.php:125
 #: includes/courses.php:183
+#: includes/post-types/courses.php:187
 msgid "Draft"
 msgstr ""
 
 #: includes/courses.php:124
 #: includes/courses.php:179
-#: includes/post-types/courses.php:194
 #: includes/courses.php:131
 #: includes/courses.php:188
+#: includes/post-types/courses.php:194
 msgid "Remove"
 msgstr ""
 
@@ -977,6 +980,7 @@ msgid "Untitled Lesson"
 msgstr ""
 
 #: includes/lessons.php:80
+#: includes/lessons.php:83
 msgid "Section"
 msgstr ""
 
