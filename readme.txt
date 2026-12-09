@@ -2,8 +2,8 @@
 Contributors: strangerstudios, paidmembershipspro, kimannwall, jarryd-long
 Tags: course, education, elearning, lms, membership, pmpro
 Requires at least: 5.4
-Tested up to: 7.1
-Stable tag: 2.2.3
+Tested up to: 7.2
+Stable tag: 2.2.4
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -135,6 +135,14 @@ Please visit [our support site at https://www.paidmembershipspro.com](http://www
 4. A course page on the site frontend showing overview content, a registration box with required levels, and a list of lessons.
 
 == Changelog ==
+= 2.2.4 - 2026-12-09 =
+* SECURITY: Sensei LMS quizzes now require the same membership access as their lesson's course, and users without access are redirected from lessons and quizzes even when Sensei counts them as enrolled. #177 (@dparker1005)
+* BUG FIX: Fixed rewrite rules not being flushed when Sensei LMS is activated or deactivated. #173 (@dparker1005)
+* BUG FIX: The Mark Lesson Complete button is now hidden from users who can't open the lesson, and lesson progress can no longer be recorded for unreleased or restricted lessons. #174 (@dparker1005)
+* BUG FIX: Fixed the `show_course_title="0"` attribute not hiding the course title in the `[pmpro_course_outline]` shortcode. #175 (@dparker1005)
+* BUG FIX: Fixed the `[pmpro_my_courses filter="inactive"]` shortcode ignoring the `limit` attribute and listing courses the member doesn't have access to. #176 (@dparker1005)
+* REFACTOR: Removed an unused Sensei LMS enrollment check from lesson access. Lessons continue to require the course's membership level. #172 (@dparker1005)
+
 = 2.2.3 - 2026-11-11 =
 * SECURITY: Lessons now follow their course's membership restriction, so non-members can no longer view lessons in restricted courses on the single lesson page, through the REST API or in RSS feeds, or mark them complete. Admins without the course's level now see the no-access message on these lessons, as for any restricted post. #167 (@dparker1005)
 * SECURITY: Restricted Tutor LMS lessons, topics and quizzes in public courses are no longer shown to non-members through Tutor LMS's lesson content AJAX request or REST API. #168 (@dparker1005)
