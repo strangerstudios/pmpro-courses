@@ -3,7 +3,7 @@ Contributors: strangerstudios, paidmembershipspro, kimannwall, jarryd-long
 Tags: course, education, elearning, lms, membership, pmpro
 Requires at least: 5.4
 Tested up to: 7.2
-Stable tag: 2.2.4
+Stable tag: 2.2.5
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -135,6 +135,9 @@ Please visit [our support site at https://www.paidmembershipspro.com](http://www
 4. A course page on the site frontend showing overview content, a registration box with required levels, and a list of lessons.
 
 == Changelog ==
+= 2.2.5 - 2026-12-09 =
+* ENHANCEMENT: Updated the My Courses block to block API version 3 for compatibility with WordPress 6.9+. #181 (@kimcoleman)
+
 = 2.2.4 - 2026-12-09 =
 * SECURITY: Sensei LMS quizzes now require the same membership access as their lesson's course, and users without access are redirected from lessons and quizzes even when Sensei counts them as enrolled. #177 (@dparker1005)
 * BUG FIX: Fixed rewrite rules not being flushed when Sensei LMS is activated or deactivated. #173 (@dparker1005)
