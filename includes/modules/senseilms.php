@@ -91,15 +91,12 @@ class PMPro_Courses_SenseiLMS extends PMPro_Courses_Module {
 			} else {
 
 				// Send lessons and other content to the parent course.
-				$meta = get_post_meta( $post->ID );
-
 				// Quizzes belong to a lesson.
 				$lesson_id = 'quiz' === $post->post_type ? Sensei()->quiz->get_lesson_id( $post->ID ) : $post->ID;
 				$course_id = Sensei()->lesson->get_course_id( $lesson_id ) ?: '';
 
-				$is_user_taking_course = Sensei()->course->is_user_enrolled( $course_id, $current_user->ID );
-
-				if ( ! $is_user_taking_course && ! empty( $course_id ) ) {
+				// Sensei enrollment alone doesn't grant access. Open Access courses count every visitor as enrolled.
+				if ( ! empty( $course_id ) ) {
 					$redirect_to = get_permalink( $course_id );
 				} else {
 					$redirect_to = null;
