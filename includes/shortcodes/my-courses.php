@@ -33,8 +33,21 @@ function pmpro_courses_shortcode_my_courses( $atts ) {
 
 	// Apply filter based on activity.
 	if ( $filter === 'inactive' ) {
-		// Only show courses with zero progress.
-		$courses = PMPro_Courses_User_Progress::pmpro_courses_get_no_activity_courses_for_user( get_current_user_id() );
+		// Only show courses the user can access with zero progress.
+		$courses = pmpro_courses_get_courses( -1, get_current_user_id() );
+		$empty_progress_courses = PMPro_Courses_User_Progress::pmpro_courses_get_no_activity_courses_for_user( get_current_user_id() );
+		$empty_course_ids = array_map( 'intval', wp_list_pluck( (array) $empty_progress_courses, 'ID' ) );
+		foreach ( $courses as $key => $course ) {
+			if ( ! in_array( $course->ID, $empty_course_ids, true ) ) {
+				unset( $courses[ $key ] );
+			}
+		}
+
+		// Apply the limit after filtering.
+		$courses = array_values( $courses );
+		if ( $course_limit > 0 ) {
+			$courses = array_slice( $courses, 0, $course_limit );
+		}
 	} else {
 		// Get all the courses available for the current user.
 		$courses = pmpro_courses_get_courses( $course_limit, get_current_user_id() );
