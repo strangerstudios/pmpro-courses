@@ -116,10 +116,9 @@ class PMPro_Courses_SenseiLMS extends PMPro_Courses_Module {
 	 * Check if a user has access to a SenseiLMS course, lesson, etc.
 	 * For courses, the default PMPro check works.
 	 * For other SenseiLMS CPTs, we first find the course_id.
-	 * For public courses, access to lessons/etc is
-	 * the same as access for the associated course.
-	 * For private courses (with assignedments),
-	 * access is true to let SenseiLMS handle it.
+	 * Access to lessons/etc is the same as access
+	 * for the associated course. Sensei enrollment
+	 * alone does not grant access.
 	 */
 	public static function has_access_to_post( $post_id = null, $user_id = null ) {
 
@@ -149,11 +148,8 @@ class PMPro_Courses_SenseiLMS extends PMPro_Courses_Module {
 				return true;
 			}
 
-			$is_user_taking_course = Sensei()->course->is_user_enrolled( $post_id, $user_id );
 			$course_id = Sensei()->lesson->get_course_id( $post_id ) ?: '';
-			if ( $is_user_taking_course ) {
-				return true;
-			} elseif ( ! empty( $course_id ) ) {
+			if ( ! empty( $course_id ) ) {
 				// Access same as course.
 				return self::pmpro_has_membership_access( $course_id, $user_id );
 			} else {
